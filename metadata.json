@@ -1,0 +1,6 @@
+{
+  "name": "The Dork Knight",
+  "description": "Command-line Google Dorking workbench and two-phase OSINT document discovery & retrieval tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
